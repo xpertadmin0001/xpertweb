@@ -1,4 +1,6 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, send_from_directory
+import json
+import os
 
 app=Flask(__name__)
 
@@ -12,13 +14,17 @@ def index():
 
 @app.route("/data1")
 def data1():
-    # Example data to pass
-    items = [
-        {"id": 1, "name": "Apple", "value": 100},
-        {"id": 2, "name": "Banana", "value": 200},
-        {"id": 3, "name": "Cherry", "value": 300}
-    ]
-    return render_template("data.html", items=items)
+    # Load JSON file
+    with open(os.path.join(app.static_folder, "data.json")) as f:
+        data = json.load(f)
+
+    # Pass only the "items" list into template
+    return render_template("data.html", items=data["items"])
+
+# Route: serve files from public folder
+@app.route("/public/<path:filename>")
+def public_files(filename):
+    return send_from_directory("public", filename)
 
 if __name__=='__main__':
     app.run()

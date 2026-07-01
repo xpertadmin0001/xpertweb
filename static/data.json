@@ -1,0 +1,7 @@
+{
+    "items":[
+        {"id": 1, "name": "Apple", "value": 100},
+        {"id": 2, "name": "Banana", "value": 200},
+        {"id": 3, "name": "Cherry", "value": 300}
+    ]
+}
