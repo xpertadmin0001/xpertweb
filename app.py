@@ -22,9 +22,9 @@ def data1():
     return render_template("data.html", items=data["items"])
 
 # Route: serve files from public folder
-@app.route("/public/<path:filename>")
-def public_files(filename):
-    return send_from_directory("public", filename)
+@app.route("/public/<path:folder_name>/<path:filename>")
+def public_files(folder_name,filename):
+    return send_from_directory(f"public/{folder_name}", filename)
 
 if __name__=='__main__':
     app.run()
