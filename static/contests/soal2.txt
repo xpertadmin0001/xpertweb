@@ -1,0 +1,16 @@
+Greetings to World
+using input like this:
+```
+5
+
+```
+
+just print out some output like this:
+```
+Hello world!
+Hello world!5
+Hello world!
+
+```
+add the number from input to the middle of the output
+in python use print('')

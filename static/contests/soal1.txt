@@ -1,0 +1,11 @@
+Greetings to World
+just print out some output like this:
+```
+Hello world!
+Hello world!
+Hello world!
+
+```
+
+
+in python use print('')

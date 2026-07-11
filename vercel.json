@@ -10,8 +10,5 @@
             "src": "/(.*)",
             "dest": "/app.py"
         }
-    ],
-    "static": {
-        "public": "public"
-    }
+    ]
 }
